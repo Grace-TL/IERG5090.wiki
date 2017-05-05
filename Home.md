@@ -11,6 +11,8 @@ Developer:
 This wiki is not only the intruduction of our application, but also a record 
 of how we get our hands dirty to develop an applicaiton in ONOS.
 
+* VM and environment
 * [Build ONOS src code](build)
 * [Start ONOS with mininet](start)
 * [Create simple framework of our app](create)
+* [Design](design)

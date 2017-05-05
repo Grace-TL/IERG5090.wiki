@@ -39,4 +39,7 @@
 * Then we would like to create command line for our user so that they can get the "statistic" whenever they want to check
   * `cd ~/lalmeasure; onos-create-app cli org.lal.app lalmeasure 1.0.0`
   * ![figs:tree3](figs/tree3.png)
-  * 
+  * Edit source code and reinstall our application
+    * `cd ~/lalmeasure; onos-app 192.168.123.1 reinstall target/lalmeasure-1.0-SNAPSHOT.oar`
+  * Then we can run our command line `lalmeasure`
+    * ![figs:command](figs/command.png) 
