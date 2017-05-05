@@ -13,4 +13,4 @@ of how we get our hands dirty to develop an applicaiton in ONOS.
 
 * [Build ONOS src code](build)
 * [Start ONOS with mininet](start)
-* [Create simple framework of our app](crate)
+* [Create simple framework of our app](create)
