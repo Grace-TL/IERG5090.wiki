@@ -8,3 +8,5 @@
     * openflow - to transmit data from switch to controller
     * onos - to create our application
   * The workload is too heavy for us to hack into all those systems, so we decided to impelement our measurement tool only in controller. Which means all the packet willbe sent to controller and controller use sketch algorithm to collect statistics.
+* Final idea
+  * Collect packets at the controller and filter the packet field values out, then pass them to the sketch algorithms.

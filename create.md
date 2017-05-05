@@ -9,8 +9,6 @@
   * Idea: In our application, we want to periodically increment a variable after sleep for some time.
   * Source Code Tree:
   * ![figs:tree2](figs/tree2.png) 
-
-
   * Edit pom.xml
     * `cd ~/lalmeasure; vim pom.xml` 
 
