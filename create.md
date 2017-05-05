@@ -28,8 +28,6 @@
     * `cd ~/lalmeasure; mvn clean install`
   * Install our App to ONOS:
     * `cd ~/lalmeasure; onos-app 192.168.123.1 install target/lalmeasure-1.0-SNAPSHOT.oar`
-  * Re-install our App to ONOS:
-    * `cd ~/lalmeasure; onos-app 192.168.123.1 reinstall target/lalmeasure-1.0-SNAPSHOT.oar`
 
 ![figs:installapp](figs/installapp.png) 
 
@@ -39,4 +37,6 @@
     * From the system log we can see that the counting variable works as we like.
  
 * Then we would like to create command line for our user so that they can get the "statistic" whenever they want to check
+  * `cd ~/lalmeasure; onos-create-app cli org.lal.app lalmeasure 1.0.0`
+  * ![figs:tree3](figs/tree3.png)
   * 
